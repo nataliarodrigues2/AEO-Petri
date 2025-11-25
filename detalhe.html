@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Detalhes da Receita | Quase Tudo Gostoso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Quase Tudo Gostoso</h1>
+        <br>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="receitas.html">Receitas</a></li>
+                <li><a href="usuario.html">Área do Usuário</a></li>
+                <li><a href="admin.html">Painel Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="detalhes-receita" class="pagina-detalhe">
+        <h2 id="titulo-receita"></h2>
+
+        <img id="imagem-receita" class="imagem-detalhe" alt="Imagem da receita">
+
+        <p id="descricao-receita" class="descricao"></p>
+
+        <p><strong>Categoria:</strong> <span id="info-categoria"></span></p>
+        <p><strong>Dificuldade:</strong> <span id="info-dificuldade"></span></p>
+        <p><strong>Tempo:</strong> <span id="info-tempo"></span></p>
+        <p><strong>Custo:</strong> <span id="info-custo"></span></p>
+        <p><strong>Cozinha:</strong> <span id="info-cozinha"></span></p>
+
+        <section>
+            <h3>Ingredientes</h3>
+            <ul id="lista-ingredientes"></ul>
+        </section>
+
+        <section>
+            <h3>Modo de Preparo</h3>
+            <ol id="lista-preparo"></ol>
+        </section>
+
+        <section>
+            <h3>Utensílios</h3>
+            <ul id="lista-utensilios"></ul>
+        </section>
+
+        <section class="comentarios">
+            <h3>Comentários e Avaliações</h3>
+
+            <p><strong>Média:</strong> <span id="media-notas">0</span>/5 ⭐</p>
+
+            <div id="area-comentarios"></div>
+
+            <h4>Adicionar comentário:</h4>
+            <form id="form-comentario">
+                <label>Nota (0–5):</label>
+                <select id="nota">
+                    <option value="0">0</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                </select>
+
+                <label>Comentário:</label>
+                <textarea id="comentario" rows="3"></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Quase Tudo Gostoso - Trabalho AEO.</p>
+    </footer>
+
+    <script src="js/categorias.js"></script>
+    <script src="js/refeicoes.js"></script>
+    <script src="js/receitas-db.js"></script>
+    <script src="js/comum.js"></script>
+    <script src="js/url-params.js"></script>
+    <script src="js/detalhe.js"></script>
+
+</body>
+
+</html>

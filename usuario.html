@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Usuário | Quase Tudo Gostoso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Quase Tudo Gostoso</h1>
+        <br>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="receitas.html">Receitas</a></li>
+                <li><a href="usuario.html">Área do Usuário</a></li>
+                <li><a href="admin.html">Painel Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="pagina-usuario">
+
+        <!-- Login / Cadastro -->
+        <section class="autenticacao">
+            <h2> | Seu Espaço Gourmet | </h2>
+
+            <div class="tabs-autenticacao">
+                <button id="tab-login" class="tab-btn active">Login</button>
+                <button id="tab-cadastro" class="tab-btn">Cadastro</button>
+            </div>
+
+            <div class="forms-container">
+
+                <form id="form-login" class="card-form active">
+                    <h3>Bem-vindo(a) de Volta!</h3>
+                    <label>Email:</label>
+                    <input id="login-email" type="email" required>
+                    <label>Senha:</label>
+                    <input id="login-senha" type="password" required>
+                    <button type="submit">Entrar</button>
+                    <p id="login-msg" class="msg-erro"></p>
+                </form>
+
+                <form id="form-cadastro" class="card-form hidden">
+                    <h3>Faça Parte!</h3>
+                    <label>Nome completo:</label>
+                    <input id="cad-nome" type="text" required>
+                    <label>Email:</label>
+                    <input id="cad-email" type="email" required>
+                    <label>Data de nascimento:</label>
+                    <input id="cad-nasc" type="date">
+                    <label>CEP:</label>
+                    <input id="cad-cep" type="text">
+                    <label>Gênero:</label>
+                    <select id="cad-genero">
+                        <option value="">Selecione</option>
+                        <option value="Feminino">Feminino</option>
+                        <option value="Masculino">Masculino</option>
+                        <option value="Outro">Outro</option>
+                    </select>
+                    <label>Senha:</label>
+                    <input id="cad-senha" type="password" required>
+                    <button type="submit">Cadastrar</button>
+                    <p id="cad-msg" class="msg-erro"></p>
+                </form>
+
+            </div>
+        </section>
+
+        <!-- Painel do usuário logado -->
+        <section id="painel-usuario" class="painel-usuario" style="display:none;">
+            <h2>Bem-vindo(a), <span id="painel-nome"></span>!</h2>
+
+            <!-- Mensagem explicativa -->
+            <p class="mensagem-usuario">
+                Bem-vindo(a) ao seu cantinho gourmet! 
+                <br>
+                <br>
+                Em breve você poderá adicionar, editar ou excluir suas receitas!
+                Enquanto isso, confira suas receitas abaixo.
+            </p>
+            <br>
+            <div id="painel-receitas">
+                <article class="card-receita">
+                    <h3>Bolo de Chocolate</h3>
+                    <p>Uma receita simples e deliciosa.</p>
+                </article>
+                <article class="card-receita">
+                    <h3>Pão Caseiro</h3>
+                    <p>Macio e perfeito para o café da manhã.</p>
+                </article>
+                <article class="card-receita">
+                    <h3>Panqueca de Banana</h3>
+                    <p>Rápida, saudável e saborosa.</p>
+                </article>
+                <article class="card-receita">
+                    <h3>Salada Colorida</h3>
+                    <p>Refrescante e fácil de preparar.</p>
+                </article>
+            </div>
+            <br>
+            <button id="btn-sair">Sair</button>
+        </section>
+
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Quase Tudo Gostoso - Trabalho AEO.</p>
+    </footer>
+
+    <script src="js/categorias.js"></script>
+    <script src="js/receitas-db.js"></script>
+    <script src="js/comum.js"></script>
+    <script src="js/usuario.js"></script>
+
+</body>
+
+</html>

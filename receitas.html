@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Receitas | Quase Tudo Gostoso</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Quase Tudo Gostoso</h1>
+    <br>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="receitas.html">Receitas</a></li>
+        <li><a href="usuario.html">Área do Usuário</a></li>
+        <li><a href="admin.html">Painel Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="filtros-busca">
+      <h2>Buscar Receitas</h2>
+
+      <form id="form-filtros" onsubmit="return false;">
+        <label for="filtro-categoria">Categoria:</label>
+        <select id="filtro-categoria">
+          <option value="">Todas</option>
+        </select>
+
+        <label for="filtro-refeicao">Refeição:</label>
+        <select id="filtro-refeicao">
+          <option value="">Todas</option>
+        </select>
+
+        <label for="filtro-dificuldade">Dificuldade:</label>
+        <select id="filtro-dificuldade">
+          <option value="">Todas</option>
+        </select>
+
+        <button id="btn-aplicar" type="button">Aplicar</button>
+        <button id="btn-limpar" type="button">Limpar</button>
+      </form>
+    </section>
+
+    <section class="lista-de-receitas">
+      <h2>Todas as Receitas</h2>
+      <div id="container-receitas" class="cards"></div>
+      <p id="mensagem-sem-resultados" style="display:none; margin-top:1rem;">
+        Nenhuma receita encontrada.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Quase Tudo Gostoso - Trabalho AEO.</p>
+  </footer>
+
+  <script src="js/categorias.js"></script>
+  <script src="js/refeicoes.js"></script>
+  <script src="js/receitas-db.js"></script>
+  <script src="js/comum.js"></script>
+  <script src="js/url-params.js"></script>
+  <script src="js/receitas.js"></script>
+
+</body>
+
+</html>

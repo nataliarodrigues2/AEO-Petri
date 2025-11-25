@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Início | Quase Tudo Gostoso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Quase Tudo Gostoso</h1>
+        <br>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="receitas.html">Receitas</a></li>
+                <li><a href="usuario.html">Área do Usuário</a></li>
+                <li><a href="admin.html">Painel Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner">
+            <h2>Bem-vindo ao portal de receitas mais gostoso da web!</h2>
+            <br>
+            <h4>Confira pratos deliciosos e escolha sua próxima receita.</h4>
+
+
+        </section>
+
+        <br>
+        <section class="receitas-populares">
+            <h2>Receitas Populares</h2>
+            <br>
+            <div id="cards-receitas" class="cards"></div>
+        </section>
+
+        <br>
+        <br>
+        <br>
+
+        <section class="categorias-principais">
+            <h2>Categorias em Destaque</h2>
+            <br>
+            <div id="cards-categorias" class="cards-categorias"></div>
+            <br>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Quase Tudo Gostoso - Trabalho AEO.</p>
+    </footer>
+
+    <script src="js/categorias.js"></script>
+    <script src="js/receitas-db.js"></script>
+    <script src="js/comum.js"></script>
+    <script src="js/index.js"></script>
+
+</body>
+
+</html>

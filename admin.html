@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Administração | Quase Tudo Gostoso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Quase Tudo Gostoso</h1>
+        <br>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="receitas.html">Receitas</a></li>
+                <li><a href="usuario.html">Área do Usuário</a></li>
+                <li><a href="admin.html">Painel Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="pagina-admin">
+
+        <!-- LOGIN DO ADMIN -->
+        <section id="admin-login-section">
+            <h2> | Administração – Acesso Restrito | </h2>
+
+            <form id="admin-login-form" class="admin-form">
+                <label>Email:</label>
+                <input type="email" id="admin-email" required>
+
+                <label>Senha:</label>
+                <input type="password" id="admin-senha" required>
+
+                <button type="submit">Entrar</button>
+            </form>
+
+            <p id="admin-login-msg" class="msg-erro"></p>
+
+            <p class="hint-login">
+                <strong>Credenciais para teste:</strong><br>
+                <br>
+                Email: <em>admin@qtg.com.br</em><br>
+                Senha: <em>@1234</em>
+            </p>
+        </section>
+
+        <!-- PAINEL ADMIN (OCULTO ATÉ LOGAR) -->
+        <section id="admin-panel" style="display:none;">
+
+            <div class="top-admin">
+                <h2>Painel de Administração</h2>
+                <button id="admin-logout" class="btn-sair">Sair</button>
+            </div>
+            <br>
+            <br>
+            <p>Gerencie as entidades do sistema.</p>
+            <br>
+            <div class="tabs-admin">
+                <button data-tab="tab-categorias" class="tab-btn active">Categorias</button>
+                <button data-tab="tab-ingredientes" class="tab-btn">Ingredientes</button>
+                <button data-tab="tab-utensilios" class="tab-btn">Utensílios</button>
+                <button data-tab="tab-dificuldades" class="tab-btn">Dificuldades</button>
+            </div>
+            <br>
+
+            <!-- CATEGORIAS -->
+            <section id="tab-categorias" class="tab-section active">
+                <h3>Gerenciar Categorias</h3>
+
+                <form id="form-categoria" class="admin-form">
+                    <input type="hidden" id="cat-id-editar">
+
+                    <label>Nome da categoria:</label>
+                    <input type="text" id="cat-nome" required>
+
+                    <button type="submit">Salvar</button>
+                </form>
+
+                <div id="lista-categorias"></div>
+            </section>
+
+            <!-- INGREDIENTES -->
+            <section id="tab-ingredientes" class="tab-section">
+                <h3>Gerenciar Ingredientes</h3>
+
+                <form id="form-ingrediente" class="admin-form">
+                    <input type="hidden" id="ing-id-editar">
+
+                    <label>Nome do ingrediente:</label>
+                    <input type="text" id="ing-nome" required>
+
+                    <button type="submit">Salvar</button>
+                </form>
+
+                <div id="lista-ingredientes-admin"></div>
+            </section>
+
+            <!-- UTENSÍLIOS -->
+            <section id="tab-utensilios" class="tab-section">
+                <h3>Gerenciar Utensílios</h3>
+
+                <form id="form-utensilio" class="admin-form">
+                    <input type="hidden" id="ut-id-editar">
+
+                    <label>Nome do utensílio:</label>
+                    <input type="text" id="ut-nome" required>
+
+                    <button type="submit">Salvar</button>
+                </form>
+
+                <div id="lista-utensilios-admin"></div>
+            </section>
+
+            <!-- DIFICULDADES -->
+            <section id="tab-dificuldades" class="tab-section">
+                <h3>Gerenciar Dificuldades</h3>
+
+                <form id="form-dificuldade" class="admin-form">
+                    <input type="hidden" id="df-id-editar">
+
+                    <label>Nome da dificuldade:</label>
+                    <input type="text" id="df-nome" required>
+
+                    <button type="submit">Salvar</button>
+                </form>
+
+                <div id="lista-dificuldades-admin"></div>
+            </section>
+
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Quase Tudo Gostoso - Trabalho AEO.</p>
+    </footer>
+
+    <script src="js/admin-auth.js"></script>
+    <script src="js/admin.js"></script>
+
+</body>
+
+</html>
